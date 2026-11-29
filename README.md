@@ -25,11 +25,12 @@ I love building autonomous systems powered by agents and multi-agent LLMs to ser
 
 | Project | Language | What it does |
 | --- | --- | --- |
-| [**Militech**](https://github.com/Hugnd-UIT/Militech) | Python | Multi-agent system that hunts and exploits vulnerabilities across entire repositories |
 | [**Arasaka**](https://github.com/Hugnd-UIT/Arasaka) | Python | Autonomous multi-agent fuzzing framework for C/C++ repositories |
 | [**Kang-Tao**](https://github.com/Hugnd-UIT/Kang-Tao) | Python | Automated CTF challenge solver powered by LLMs |
-| [**Budget-Arms**](https://github.com/Hugnd-UIT/Budget-Arms) | Python | Hybrid ML and LLM agent framework for DDoS defense |
+| [**Militech**](https://github.com/Hugnd-UIT/Militech) | Python | Multi-agent system that hunts and exploits vulnerabilities across entire repositories |
+| [**Net-Watch**](https://github.com/Hugnd-UIT/Net-Watch) | Python | Hybrid ML and LLM agent framework for DDoS defense |
 | [**Trauma-Team**](https://github.com/Hugnd-UIT/Trauma-Team) | Python | LLM-driven Windows disk recovery for NTFS and FAT12/16/32 |
+| [**Zetatech**](https://github.com/Hugnd-UIT/Zetatech) | Go | Multi-agent framework for autonomous penetration testing |
 
 ---
 
